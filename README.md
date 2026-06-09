@@ -14,3 +14,11 @@
 
 # \- Lesson 2: Modified README and pushed changes
 
+
+
+\## Lesson 3
+
+
+
+In this lesson, I learned how to create and use a Git branch.
+
